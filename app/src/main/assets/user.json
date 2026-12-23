@@ -1,0 +1,8 @@
+{
+  "id": 1,
+  "name": "Алина",
+  "avatar": "profile_avatar",
+  "favoriteWalkIds": [1],
+  "completedWalkIds": [2],
+  "myPlaceIds": [1, 2, 3]
+}

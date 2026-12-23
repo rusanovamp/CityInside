@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Мозаичный дворик",
+    "description": "Уютный двор, украшенный яркими мозаичными композициями.",
+    "address": "Санкт-Петербург",
+    "image": "place_mosaic",
+    "mapImage": "map_mosaic"
+  },
+  {
+    "id": 2,
+    "name": "Дом Бака",
+    "description": "Исторический доходный дом с необычной архитектурой.",
+    "address": "Санкт-Петербург",
+    "image": "place_baka",
+    "mapImage": "map_baka"
+  },
+  {
+    "id": 3,
+    "name": "Толстовский дом",
+    "description": "Архитектурный ансамбль с внутренними дворами и арками.",
+    "address": "Санкт-Петербург",
+    "image": "place_tolstoy",
+    "mapImage": "map_tolstoy"
+  }
+]

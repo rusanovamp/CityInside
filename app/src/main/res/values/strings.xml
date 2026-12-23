@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">CityInside</string>
+    <string name="loading">Загрузка...</string>
+    <string name="load_error">Не удалось загрузить данные</string>
+    <string name="retry">Повторить</string>
+    <string name="empty_data">Нет данных</string>
+    <string name="nav_home">Главная</string>
+    <string name="nav_my_places">Мои места</string>
+    <string name="nav_profile">Профиль</string>
+</resources>
