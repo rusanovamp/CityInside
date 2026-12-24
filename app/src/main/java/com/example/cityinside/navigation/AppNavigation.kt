@@ -138,20 +138,12 @@ fun AppNavigation() {
                     walkId = walkId,
                     pointIndex = pointIndex,
                     onNextPoint = {
-                        if (pointIndex < 2) {
-                            navController.navigate(
-                                Routes.navigation(
-                                    walkId,
-                                    pointIndex + 1
-                                )
-                            ) {
-                                popUpTo(
-                                    Routes.navigation(walkId, pointIndex)
-                                ) {
-                                    inclusive = true
-                                }
-                            }
-                        }
+                        navController.navigate(
+                            Routes.navigation(
+                                walkId,
+                                pointIndex + 1
+                            )
+                        )
                     },
                     onFinish = {
                         navController.navigate(Routes.HISTORY) {
