@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="walk_back">Назад</string>
+    <string name="walk_title">Путь: %1$s</string>
+    <string name="walk_point_number">Точка %1$d из %2$d</string>
+    <string name="walk_map">Карта маршрута</string>
+    <string name="walk_next_point">Следующая точка</string>
+    <string name="walk_place_name">Мозаичный дворик</string>
+    <string name="walk_distance">До места: 250 м - 3 минуты</string>
+    <string name="walk_pause">Приостановить прогулку</string>
+    <string name="walk_resume">Возобновить прогулку</string>
+    <string name="walk_arrived">Я на месте</string>
+    <string name="walk_about_place">О месте</string>
+    <string name="walk_place_address">ул. Чайковского, 2/7</string>
+    <string name="walk_place_description">Необычный двор Петербурга, украшенный разноцветными мозаиками, скульптурами и декоративными панно. Здесь даже стены и скамейки превращены в произведения искусства.</string>
+    <string name="walk_free_entry">Свободный вход</string>
+    <string name="walk_rate_place">Оцените место</string>
+    <string name="walk_choose_rating">Выберите оценку</string>
+    <string name="walk_selected_rating">Ваша оценка: %1$d из 5</string>
+    <string name="walk_star_description">Оценка %1$d из 5</string>
+    <string name="walk_report_problem">Сообщить о проблеме</string>
+    <string name="walk_continue">Продолжить прогулку</string>
+    <string name="walk_finish">Завершить прогулку</string>
+    <string name="walk_problem_description">Опишите проблему</string>
+    <string name="walk_dialog_done">Готово</string>
+    <string name="walk_dialog_cancel">Отмена</string>
+    <string name="walk_image_unavailable">Нет изображения</string>
+    <string name="walk_rating_error">Не удалось сохранить оценку. Попробуйте ещё раз.</string>
+    <string name="walk_finishing">Завершение прогулки...</string>
+    <string name="walk_finish_error">Не удалось завершить прогулку. Попробуйте ещё раз.</string>
+    <string name="walk_report_saved">Сообщение сохранено на устройстве</string>
+</resources>
