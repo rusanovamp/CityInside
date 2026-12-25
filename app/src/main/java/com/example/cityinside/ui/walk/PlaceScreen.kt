@@ -90,8 +90,8 @@ fun PlaceScreen(
     }
 
     val rating = state.rating
-
     val isLastPoint = pointIndex == state.totalPoints - 1
+    val backDescription = stringResource(R.string.walk_back)
 
     LaunchedEffect(state.finished) {
         if (state.finished) {
@@ -110,9 +110,6 @@ fun PlaceScreen(
             modifier = Modifier.fillMaxWidth(),
             verticalAlignment = Alignment.CenterVertically
         ) {
-
-            val backDescription = stringResource(R.string.walk_back)
-
             IconButton(
                 onClick = onBack,
                 enabled = !state.finishing,
@@ -120,15 +117,22 @@ fun PlaceScreen(
                     contentDescription = backDescription
                 }
             ) {
-                Text(
-                    text = "‹",
-                    fontSize = 36.sp,
-                    color = MaterialTheme.colorScheme.primary
-                )
+                Box(
+                    modifier = Modifier.fillMaxSize(),
+                    contentAlignment = Alignment.CenterStart
+                ) {
+                    Text(
+                        text = "‹",
+                        modifier = Modifier.offset(y = (-2).dp),
+                        fontSize = 32.sp,
+                        color = MaterialTheme.colorScheme.primary
+                    )
+                }
             }
 
             Text(
                 text = stringResource(R.string.walk_about_place),
+                modifier = Modifier.weight(1f),
                 style = MaterialTheme.typography.headlineSmall
             )
         }

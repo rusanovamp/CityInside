@@ -8,7 +8,6 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 
-// Временная заготовка для проверки экранов и навигации
 @Composable
 fun ScreenPlaceholder(
     title: String,

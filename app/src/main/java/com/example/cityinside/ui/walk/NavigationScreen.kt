@@ -116,11 +116,16 @@ fun NavigationScreen(
                     contentDescription = backDescription
                 }
             ) {
-                Text(
-                    text = "‹",
-                    fontSize = 32.sp,
-                    color = MaterialTheme.colorScheme.primary
-                )
+                Box(
+                    modifier = Modifier.fillMaxSize(),
+                    contentAlignment = Alignment.CenterStart
+                ) {
+                    Text(
+                        text = "‹",
+                        fontSize = 32.sp,
+                        color = MaterialTheme.colorScheme.primary
+                    )
+                }
             }
 
             Text(
@@ -128,6 +133,7 @@ fun NavigationScreen(
                     R.string.walk_title,
                     place.name
                 ),
+                modifier = Modifier.weight(1f),
                 style = MaterialTheme.typography.headlineSmall
             )
         }
