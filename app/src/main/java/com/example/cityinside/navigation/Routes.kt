@@ -7,7 +7,6 @@ object Routes {
     const val HISTORY = "history"
     const val MY_PLACES = "my_places"
     const val CREATE_ROUTE = "create_route"
-
     const val WALK_DETAIL = "walk_detail/{walkId}"
     const val NAVIGATION = "navigation/{walkId}/{pointIndex}"
     const val PLACE = "place/{walkId}/{pointIndex}"
