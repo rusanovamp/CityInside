@@ -26,3 +26,12 @@ fun CityInsideTheme(
         content = content
     )
 }
+
+object GorodColors {
+    val Olive = androidx.compose.ui.graphics.Color(0xFF556B2F)
+    val OliveSoft = androidx.compose.ui.graphics.Color(0xFFE8ECE0)
+    val CardBg = androidx.compose.ui.graphics.Color(0xFFFFFFFF)
+    val Outline = androidx.compose.ui.graphics.Color(0xFFE0E0E0)
+    val TextPrimary = androidx.compose.ui.graphics.Color(0xFF1C1B1F)
+    val Muted = androidx.compose.ui.graphics.Color(0xFF757575)
+}
