@@ -1,4 +1,17 @@
 <resources>
+<string name="profile_title">Профиль</string>
+<string name="profile_completed_walks">Пройдено прогулок: %1$d</string>
+<string name="profile_favorite_walks">В избранном: %1$d</string>
+<string name="profile_saved_places">Моих мест: %1$d</string>
+<string name="btn_history">История прогулок</string>
+<string name="btn_my_places">Мои места</string>
+
+<string name="history_title">История прогулок</string>
+<string name="history_walk_info">%1$d мин • %2$.1f км</string>
+<string name="history_empty">Вы ещё не завершили ни одной прогулки</string>
+<string name="btn_back">Назад</string>
+<string name="btn_retry">Повторить</string>
+<string name="error_loading">Не удалось загрузить данные</string>
     <string name="app_name">CityInside</string>
     <string name="loading">Загрузка...</string>
     <string name="load_error">Не удалось загрузить данные</string>

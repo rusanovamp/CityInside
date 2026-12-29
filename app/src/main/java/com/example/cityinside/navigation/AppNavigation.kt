@@ -167,26 +167,9 @@ fun AppNavigation() {
 
             composable(Routes.HISTORY) {
                 HistoryScreen(
-                    onBack = { navController.popBackStack() }
-                )
-            }
-
-            // Мои места
-            composable(Routes.MY_PLACES) {
-                MyPlacesScreen(
-                    onCreateRoute = {
-                        navController.navigate(Routes.CREATE_ROUTE)
-                    }
-                )
-            }
-
-            composable(Routes.CREATE_ROUTE) {
-                CreateRouteScreen(
-                    onSave = {
-                        navController.popBackStack()
-                    },
-                    onBack = {
-                        navController.popBackStack()
+                    onBack = { navController.popBackStack() },
+                    onWalkClick = { walkId ->
+                        navController.navigate(Routes.walkDetail(walkId))
                     }
                 )
             }
